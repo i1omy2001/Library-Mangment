@@ -1,5 +1,7 @@
 # LIBRARY MANAGEMENT SYSTEM
 
+
+
 class Book:
 
     library_name = "المكتبة المركزية"
