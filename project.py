@@ -232,7 +232,7 @@ class Library:
                 break
 
             else:
-                print("اختيار غير صحيح")
+                print("اختيار غير صحيح ")
 
 my_library = Library()
 my_library.menu()
